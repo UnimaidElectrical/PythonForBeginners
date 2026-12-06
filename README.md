@@ -21,10 +21,10 @@ The implementations are for learning purposes Only. If you want to contribute mo
 
 ## Inspiration
 
-This is a basic course in python to help new and old student get the fundamentals they need to start coding as soon as possible.
-This channel will host problems of a vast array from simple logic to Psuedo code 
+This is a basic course in python to help new and old students get the fundamentals they need to start coding as soon as possible.
+This repository will host problems of a vast array from simple logic to Psuedo code.
 
 ## Contributing Guidelines
 
-To contribute make sure the solution or Algorithm belongs to the right folders and haven't been commited yet! Make sure to add the number of the Issue in your PR.
+To contribute make sure the solution or Algorithm belongs to the right folders and haven't been commited by another contributor yet! Make sure to add the number of the Issue in your PR.
 
