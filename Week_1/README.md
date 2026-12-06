@@ -1,13 +1,13 @@
 # PythonForBeginners
-First week of Python For Beginners module
+First week of Python For Beginners module starting from the basics
 
-Topics for the week
+Topics for the first week
 
 1.	How Python Runs Programs
 a.	Introducing the Python Interpreter
-b.	Program Execution
+b.	Program Execution steps
 c.	The Programmer’s View
-d.	Python’s View
+d.	Python’s View of written code
 e.	Execution Model Variations
 
 
